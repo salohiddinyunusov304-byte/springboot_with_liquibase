@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - includeAll:
+      path: db/changelog/create
+  - includeAll:
+      path: db/changelog/createWithYaml
+#  - include:
+#      file: db/changelog/create/202604152255_create_roles_tables.sql
+#  - include:
+#      file: db/changelog/create/202604152305_create_roles_tables.sql

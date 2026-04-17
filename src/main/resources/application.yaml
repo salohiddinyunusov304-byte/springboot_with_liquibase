@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: sprinboot-with-liquibase
+  datasource:
+    url: jdbc:postgresql://localhost:5433/liquibase
+    username: postgres
+    password: 12345
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+#      ddl-auto: create - agar oldin yaratilgan bolsa uni drop qilib keyin yana create qiladi
+#    ddl-auto: update - bunda oldin yaratilgan tablega tegmaydi, faqat qoshimcha row lar qowiwi mn
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8070
+
+

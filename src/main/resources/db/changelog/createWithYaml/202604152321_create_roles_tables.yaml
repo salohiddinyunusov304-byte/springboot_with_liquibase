@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 202604152320_create_roles_tables
+      author: s.yunusov
+      changes:
+        - createTable:
+            tableName: roles2_with_yaml
+            columns:
+              - column:
+                  name: id
+                  type: serial
+                  constraints:
+                    primaryKey: true
+
+              - column:
+                  name: role_name
+                  type: varchar
+
+              - column:
+                  name: code
+                  type: varchar
+                  constraints:
+                    unique: true
+                    nullable: false
